@@ -1,0 +1,31 @@
+{
+  "background": "#FAF6EE",
+  "caption_y": {"16:9": 965, "9:16": 1310, "1:1": 960},
+  "caption": {
+    "weight": 800,
+    "size": 40,
+    "color": "#FFFDF8",
+    "box": "#1C1917E8",
+    "border": "#FFFFFF24",
+    "radius": 14,
+    "pad": [24, 12],
+    "uppercase": false,
+    "max_words": 4,
+    "max_chars": 28,
+    "emphasis": "#F59E0B"
+  },
+  "theme": {
+    "background": "#FAF6EE",
+    "surface": "#FFFFFF",
+    "surface_2": "#EFE8DA",
+    "border": "#1C191722",
+    "text": "#1C1917",
+    "muted": "#57534E",
+    "accent": "#D95D39",
+    "accent_2": "#1D568C",
+    "good": "#2E8B6E",
+    "warn": "#F59E0B",
+    "danger": "#C2410C"
+  },
+  "sound_effects": "on"
+}
